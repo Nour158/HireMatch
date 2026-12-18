@@ -34,3 +34,7 @@ results/agent_logs/*
 .vscode/
 .idea/
 .DS_Store
+# Career knowledge datasets
+data/knowledge_base/*
+!data/knowledge_base/.gitkeep
+data/private_cv/
