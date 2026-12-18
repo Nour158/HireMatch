@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# API keys and credentials
+.env
+.env.*
+!.env.example
+
+# Datasets and private CVs
+data/raw/*
+data/processed/*
+data/live_jobs/*
+!data/**/.gitkeep
+
+# Model weights
+models/*
+!models/.gitkeep
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+
+# Private execution logs
+results/agent_logs/*
+!results/agent_logs/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
