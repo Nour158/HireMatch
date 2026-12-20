@@ -1,20 +1,24 @@
 {
   "starting_commit": "5b265a8",
   "branch": "data-processing",
-  "selected_model": "Siamese BiLSTM",
+  "selected_model": "Fine-tuned SBERT",
   "selection_criterion": "validation macro F1",
   "shared_split_manifest": "results/metrics/split_manifest.json",
   "completed_models": [
-    "Siamese BiLSTM",
-    "TF-IDF"
-  ],
-  "missing_core_models": [
     "Fine-tuned SBERT",
-    "Pretrained SBERT"
+    "Siamese BiLSTM",
+    "Pretrained SBERT",
+    "TF-IDF",
+    "Multilingual SBERT"
   ],
+  "missing_core_models": [],
   "real_world_metrics_available": false,
   "model_artifacts": [
     "models\\bilstm_best.keras",
+    "models\\hirematch_sbert_final",
+    "models\\sbert_finetuned_thresholds.json",
+    "models\\sbert_multilingual_thresholds.json",
+    "models\\sbert_pretrained_thresholds.json",
     "models\\tfidf_thresholds.json",
     "models\\tfidf_vectorizer.joblib"
   ],
@@ -27,5 +31,7 @@
     "Skill extraction is dictionary-based; human annotation required for quality estimates.",
     "Models may truncate long documents; verify Arabic and cross-language performance.",
     "No Agentic AI is implemented by Person 2."
-  ]
+  ],
+  "test_fingerprint": "84fff8b8e511091ed320422ca27f2e09fbd8fa70aa94fa9329bf08b455d8d5a7",
+  "sbert_environment": "results/metrics/sbert_environment.json"
 }

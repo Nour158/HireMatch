@@ -1,0 +1,16 @@
+{
+  "model": "Multilingual SBERT",
+  "accuracy": 0.5438174394867308,
+  "precision_macro": 0.41295180004492166,
+  "recall_macro": 0.40088092836585415,
+  "f1_macro": 0.4048737985453245,
+  "f1_weighted": 0.533320107457813,
+  "validation_f1": 0.4188567966123069,
+  "test_fingerprint": "84fff8b8e511091ed320422ca27f2e09fbd8fa70aa94fa9329bf08b455d8d5a7",
+  "test_rows": 13716,
+  "inference_seconds": 2.554509199999302,
+  "thresholds": [
+    0.4335973036289215,
+    0.535420298576355
+  ]
+}

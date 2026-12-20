@@ -1,0 +1,16 @@
+{
+  "model": "Pretrained SBERT",
+  "accuracy": 0.6566054243219598,
+  "precision_macro": 0.5437226691301421,
+  "recall_macro": 0.5069953170523503,
+  "f1_macro": 0.5148456906725701,
+  "f1_weighted": 0.6271725149486813,
+  "validation_f1": 0.5649778226798872,
+  "test_fingerprint": "84fff8b8e511091ed320422ca27f2e09fbd8fa70aa94fa9329bf08b455d8d5a7",
+  "test_rows": 13716,
+  "inference_seconds": 2.405445399999735,
+  "thresholds": [
+    0.4743774151802063,
+    0.5629200279712677
+  ]
+}

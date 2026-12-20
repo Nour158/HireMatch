@@ -1,5 +1,5 @@
 {
   "selected_by": "validation_f1",
-  "model": "Siamese BiLSTM",
+  "model": "Fine-tuned SBERT",
   "test_fingerprint": "84fff8b8e511091ed320422ca27f2e09fbd8fa70aa94fa9329bf08b455d8d5a7"
 }

@@ -1,9 +1,11 @@
 {
   "primary": {
     "approved": false,
-    "license": "No explicit license stated on dataset card",
+    "license": "Historical CC BY 4.0; current license unspecified; upstream licensing unverified",
     "provenance": "https://huggingface.co/datasets/med2425/resume-job-fit-merged-v1",
-    "notes": "93,733 resume-job pairs. Augmented data with Qwen2.5-32B-generated labels. Intended for resume-job compatibility modeling. Training permissions require confirmation."
+    "notes": "93,733 resume-job pairs. Qwen2.5-32B-generated compatibility labels. Not verified hiring outcomes. Redistribution and commercial deployment rights remain unresolved.",
+    "scope": "Local academic research prototype",
+    "local_research_confirmed": true
   },
   "supplementary": {
     "approved": false,
