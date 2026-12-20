@@ -22,8 +22,8 @@
     "models\\tfidf_thresholds.json",
     "models\\tfidf_vectorizer.joblib"
   ],
-  "knowledge_records": 0,
-  "skill_vocabulary_size": 38,
+  "knowledge_records": 4055,
+  "skill_vocabulary_size": 22022,
   "limitations": [
     "Exact deduplication does not guarantee absence of near duplicates.",
     "Original labels require provenance verification; proxy labels are not hiring outcomes.",
@@ -33,5 +33,11 @@
     "No Agentic AI is implemented by Person 2."
   ],
   "test_fingerprint": "84fff8b8e511091ed320422ca27f2e09fbd8fa70aa94fa9329bf08b455d8d5a7",
-  "sbert_environment": "results/metrics/sbert_environment.json"
+  "sbert_environment": "results/metrics/sbert_environment.json",
+  "knowledge_summary": "results/metrics/knowledge_summary.json",
+  "knowledge_artifacts": {
+    "knowledge": "data/processed/career_knowledge.jsonl",
+    "vocabulary": "data/processed/skill_vocabulary.json"
+  },
+  "knowledge_attribution": "results/metrics/knowledge_attribution.md"
 }

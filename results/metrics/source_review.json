@@ -26,16 +26,16 @@
     "notes": "8,546 historical Arabic and Middle Eastern job advertisements. Gender is excluded from compatibility scoring."
   },
   "onet": {
-    "approved": false,
-    "license": "Requires verification",
+    "approved": true,
+    "license": "CC BY 4.0 (official downloadable database files)",
     "provenance": "https://www.onetcenter.org/database.html",
-    "notes": "O*NET version 31.1 occupational knowledge base. Skills, occupations and career requirements."
+    "notes": "O*NET 31.1; attribution and adaptation notice in knowledge_attribution.md; https://www.onetcenter.org/license_db.html"
   },
   "esco": {
-    "approved": false,
-    "license": "Requires verification",
-    "provenance": "https://esco.ec.europa.eu/",
-    "notes": "ESCO version 1.2.1 occupational and skills taxonomy. Used for skill normalization and career knowledge."
+    "approved": true,
+    "license": "Commission Decision 2011/833/EU; ESCO acknowledgement and adaptations disclosed",
+    "provenance": "https://esco.ec.europa.eu/en/use-esco/download",
+    "notes": "ESCO v1.2.1 English CSV; reuse conditions at https://esco.ec.europa.eu/en/about-esco/faq?page=1"
   },
   "remotive": {
     "approved": false,

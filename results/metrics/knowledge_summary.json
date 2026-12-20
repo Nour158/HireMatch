@@ -1,0 +1,67 @@
+{
+  "created_utc": "2026-12-20T14:50:44.932565+00:00",
+  "input_files": {
+    "esco_skills": {
+      "path": "data\\knowledge_base\\esco\\skills_en.csv",
+      "rows": 13960,
+      "sha256": "d03b10efca94b4bcfa260a992cfde89c375f0fa12095d6662a663cfd2f9f2950"
+    },
+    "esco_occupations": {
+      "path": "data\\knowledge_base\\esco\\occupations_en.csv",
+      "rows": 3043,
+      "sha256": "8034348d84b6d1dd24a5bcf9609186ecbba0a85457ee2eacd65bddec33a51b4a"
+    },
+    "esco_relations": {
+      "path": "data\\knowledge_base\\esco\\occupationSkillRelations_en.csv",
+      "rows": 126051,
+      "sha256": "e1a46511f0ef4d505f106f1d41f528ef76d289f93e59d4d0cbaac38986102c44"
+    },
+    "onet_occupations": {
+      "path": "data\\knowledge_base\\onet\\db_31_1_csv\\occupation_data.csv",
+      "rows": 1016,
+      "sha256": "a09eae1d6609686e44e05b7290993a1c8b523d8ca224bc0eedc194c855c3ee02"
+    },
+    "onet_software": {
+      "path": "data\\knowledge_base\\onet\\db_31_1_csv\\software_skills.csv",
+      "rows": 31821,
+      "sha256": "74d3f02019cac94044b066a70c04acad15e051d8921516d78f63f5c4124d393a"
+    },
+    "onet_essential": {
+      "path": "data\\knowledge_base\\onet\\db_31_1_csv\\essential_skills.csv",
+      "rows": 18200,
+      "sha256": "68c4d31d8c55077238395dca40cc4e6d32e6a608b5474bb8264b1f98ae415bd7"
+    }
+  },
+  "knowledge_records": 4055,
+  "records_by_source": {
+    "ESCO v1.2.1": 3039,
+    "O*NET 31.1": 1016
+  },
+  "records_with_skills": 3962,
+  "skill_vocabulary_size": 22022,
+  "alias_count": 105048,
+  "esco_relationships_joined": 126051,
+  "esco_unjoined_occupation_rows": 0,
+  "esco_unjoined_skill_rows": 0,
+  "onet_unjoined_software_rows": 0,
+  "onet_unjoined_importance_rows": 0,
+  "title_keyword_coverage": {
+    "AI / data": 5,
+    "Robotics / engineering": 18,
+    "Business / finance": 52
+  },
+  "artifacts": {
+    "knowledge": "data/processed/career_knowledge.jsonl",
+    "vocabulary": "data/processed/skill_vocabulary.json"
+  },
+  "artifact_sha256": {
+    "knowledge": "61b81c172428d333ffd0dc39d6519c111d70b9763552cffc2df0520138f411ed",
+    "vocabulary": "30d37de038722931752c328a5f6b3c332b217f95bff03faf32637945dc0bb02c"
+  },
+  "limitations": [
+    "English source files only; not evidence of Arabic extraction accuracy.",
+    "Dictionary aliases require independent annotation and may be ambiguous.",
+    "Occupation skills are not verified current job requirements.",
+    "Knowledge preparation is not RAG retrieval evaluation."
+  ]
+}
