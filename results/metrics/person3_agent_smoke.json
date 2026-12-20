@@ -1,0 +1,82 @@
+{
+  "evaluation_type": "unlabeled workflow smoke tests",
+  "device": "cuda",
+  "source_trace": [
+    {
+      "source": "mena",
+      "mode": "local_snapshot",
+      "received": 61,
+      "usable": 61,
+      "error_type": ""
+    },
+    {
+      "source": "remotive",
+      "mode": "local_snapshot",
+      "received": 13,
+      "usable": 13,
+      "error_type": ""
+    }
+  ],
+  "usable_listing_count": 74,
+  "cases": [
+    {
+      "field": "AI/Data",
+      "countries": [
+        "Egypt",
+        "UAE",
+        "Saudi Arabia",
+        "Kuwait",
+        "Jordan",
+        "Qatar"
+      ],
+      "pool_count": 74,
+      "direct_count": 0,
+      "alternative_count": 3,
+      "career_evidence_count": 5,
+      "skill_review_count": 12,
+      "planner_steps": 8,
+      "seconds": 0.377,
+      "status": "workflow_smoke_test"
+    },
+    {
+      "field": "Robotics/Automation",
+      "countries": [
+        "Egypt",
+        "UAE",
+        "Saudi Arabia",
+        "Kuwait",
+        "Jordan",
+        "Qatar"
+      ],
+      "pool_count": 74,
+      "direct_count": 0,
+      "alternative_count": 3,
+      "career_evidence_count": 5,
+      "skill_review_count": 12,
+      "planner_steps": 8,
+      "seconds": 0.131,
+      "status": "workflow_smoke_test"
+    },
+    {
+      "field": "Business",
+      "countries": [
+        "Egypt"
+      ],
+      "pool_count": 74,
+      "direct_count": 0,
+      "alternative_count": 0,
+      "career_evidence_count": 5,
+      "skill_review_count": 12,
+      "planner_steps": 8,
+      "seconds": 0.107,
+      "status": "workflow_smoke_test"
+    }
+  ],
+  "limitations": [
+    "Latest successful run may not be current",
+    "Title and location signals are heuristic",
+    "Skill overlap is not validated extraction accuracy",
+    "No LLM generation or external actions",
+    "Independent human relevance evaluation remains separate"
+  ]
+}

@@ -38,3 +38,7 @@ results/agent_logs/*
 data/knowledge_base/*
 !data/knowledge_base/.gitkeep
 data/private_cv/
+
+# Local evaluation artifacts
+results/metrics/*_predictions.csv
+results/metrics/data_inventory.csv

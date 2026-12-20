@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HireMatch — Career workspace</title><link rel="stylesheet" href="/app.css"><script defer src="/app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="/">hire<span>match</span><small>CAREER WORKSPACE</small></a>
+  <div id="system" class="system" role="status">Checking local model files…</div>
+</header>
+<main>
+  <section class="intro">
+    <div><p class="eyebrow">CAREER EXPLORATION</p><h1>Find your next opportunity.</h1><p class="sub">Match your experience to available jobs, explore career pathways and identify skills to review.</p></div>
+    <aside class="index-status"><span>Career knowledge</span><strong id="knowledge">—</strong><small id="index-detail">Loading index summary</small></aside>
+  </section>
+  <div class="workspace">
+    <form class="panel profile" id="profile-form">
+      <div class="section-head"><h2>Your profile</h2><p>Start with a CV or a short skills summary.</p></div>
+      <label for="file">Upload CV</label>
+      <div class="upload"><input id="file" type="file" accept=".pdf,.docx,.txt"><small>PDF, DOCX or UTF-8 TXT · up to 5 MB</small></div>
+      <div class="separator">or paste profile text</div>
+      <div class="label-row"><label for="profile">Profile text</label><button type="button" class="linkbutton" id="example">Use sample</button></div>
+      <textarea id="profile" maxlength="50000" rows="7" placeholder="Skills, projects, experience and education…"></textarea>
+      <div class="section-head split"><h2>Search preferences</h2></div>
+      <label for="field">Career field</label>
+      <select id="field"><option>AI/Data</option><option>Robotics/Automation</option><option>Business</option><option>Software/IT</option><option>Any field</option></select>
+      <fieldset><legend>Target locations</legend>
+      <label class="worldwide"><input id="worldwide" type="checkbox" name="country" value="Worldwide"> <span><strong>Worldwide destinations</strong><small>Search across countries; visa and work eligibility not verified.</small></span></label>
+      <div class="countries" id="regional-countries">
+        <label><input type="checkbox" name="country" value="Egypt" checked> Egypt</label>
+        <label><input type="checkbox" name="country" value="UAE"> UAE</label>
+        <label><input type="checkbox" name="country" value="Saudi Arabia"> Saudi Arabia</label>
+        <label><input type="checkbox" name="country" value="Kuwait"> Kuwait</label>
+        <label><input type="checkbox" name="country" value="Jordan"> Jordan</label>
+        <label><input type="checkbox" name="country" value="Qatar"> Qatar</label>
+      </div><details id="other-countries" class="location-details"><summary>More countries</summary><div class="countries">        <label><input type="checkbox" name="country" value="Bahrain"> Bahrain</label>
+        <label><input type="checkbox" name="country" value="Oman"> Oman</label>
+        <label><input type="checkbox" name="country" value="Morocco"> Morocco</label>
+        <label><input type="checkbox" name="country" value="Tunisia"> Tunisia</label>
+        <label><input type="checkbox" name="country" value="United States"> United States</label>
+        <label><input type="checkbox" name="country" value="Canada"> Canada</label>
+        <label><input type="checkbox" name="country" value="United Kingdom"> United Kingdom</label>
+        <label><input type="checkbox" name="country" value="Germany"> Germany</label>
+        <label><input type="checkbox" name="country" value="France"> France</label>
+        <label><input type="checkbox" name="country" value="Netherlands"> Netherlands</label>
+        <label><input type="checkbox" name="country" value="Spain"> Spain</label>
+        <label><input type="checkbox" name="country" value="Italy"> Italy</label>
+        <label><input type="checkbox" name="country" value="Portugal"> Portugal</label>
+        <label><input type="checkbox" name="country" value="Ireland"> Ireland</label>
+        <label><input type="checkbox" name="country" value="Switzerland"> Switzerland</label>
+        <label><input type="checkbox" name="country" value="Sweden"> Sweden</label>
+        <label><input type="checkbox" name="country" value="Denmark"> Denmark</label>
+        <label><input type="checkbox" name="country" value="Belgium"> Belgium</label>
+        <label><input type="checkbox" name="country" value="Austria"> Austria</label>
+        <label><input type="checkbox" name="country" value="Poland"> Poland</label>
+        <label><input type="checkbox" name="country" value="Australia"> Australia</label>
+        <label><input type="checkbox" name="country" value="New Zealand"> New Zealand</label>
+        <label><input type="checkbox" name="country" value="India"> India</label>
+        <label><input type="checkbox" name="country" value="Singapore"> Singapore</label>
+        <label><input type="checkbox" name="country" value="Malaysia"> Malaysia</label>
+        <label><input type="checkbox" name="country" value="Japan"> Japan</label>
+        <label><input type="checkbox" name="country" value="South Korea"> South Korea</label>
+        <label><input type="checkbox" name="country" value="Turkey"> Turkey</label>
+        <label><input type="checkbox" name="country" value="Brazil"> Brazil</label>
+        <label><input type="checkbox" name="country" value="Mexico"> Mexico</label>
+        <label><input type="checkbox" name="country" value="South Africa"> South Africa</label></div></details></fieldset>
+      <label for="keywords">Optional job title keywords</label>
+      <input id="keywords" type="text" maxlength="200" placeholder="Robotics, ROS, embedded">
+      <small class="help">Separate keywords with commas (any match). Leave empty for the full career field.</small>
+      <label for="age">Posting age</label><select id="age"><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option><option value="any">Any age — include historical listings</option></select>
+      <div class="opts">
+        <label><input id="unknown-age" type="checkbox"> Include jobs with no posting date</label>
+        <label><input id="entry" type="checkbox" checked> Entry-level / graduate roles only</label>
+        <label><input id="remote" type="checkbox" checked> Include remote opportunities</label>
+        <label><input id="uncertain" type="checkbox"> Include jobs with unclear location</label>
+        <label><input id="refresh" type="checkbox" checked> Fetch / refresh international job feeds</label>
+        <small>Remotive, Jobicy, Arbeitnow and last successful MENA run. Cached between provider refresh windows; no paid scraper runs.</small>
+      </div>
+      <label for="topk">Maximum recommendations</label><select id="topk"><option>3</option><option>5</option><option selected>10</option><option>20</option></select>
+      <button id="submit" class="primary" type="submit">Find opportunities <span aria-hidden="true">→</span></button>
+      <p class="privacy">Your CV is processed locally and not sent to a job API. Review provider permissions before enabling data sources.</p>
+      <div id="form-error" role="alert" hidden></div>
+    </form>
+    <section class="main-panel">
+      <section class="panel action-intro"><div><h2>Application assistant</h2><p>Prepare, edit and approve an application before filling the employer form.</p></div><button type="button" id="demo-application" class="secondary">Try demo form</button></section>
+      <div class="result-head"><div><h2>Your career brief</h2><p id="result-subtitle">Ranked with HireMatch's fine-tuned sentence model.</p></div><button id="download" class="secondary" type="button" hidden>Export report</button></div>
+      <div id="busy" class="notice" role="status" hidden>Fetching permitted job feeds and ranking locally… The first run may take longer while models load and APIs respond.</div>
+      <div id="empty" class="empty panel">
+        <div class="abstract"><span class="orb"></span><span class="orbit"></span><span class="orbit two"></span><span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span></div>
+        <h3>Make your next move informed.</h3><p>Add a profile, select your career preferences and run the local matching agent. You’ll receive ranked opportunities, occupation evidence and skill guidance.</p>
+      </div>
+      <div id="results" hidden>
+        <div class="stats">
+          <div class="metric"><span>Retrieved listings</span><strong id="pool">0</strong><small>Unique feed / snapshot records</small></div>
+          <div class="metric"><span>Direct options shown</span><strong id="direct-count">0</strong><small id="direct-detail">Preference filters</small></div>
+          <div class="metric"><span>Career evidence</span><strong id="evidence-count">0</strong><small>Source-linked records</small></div>
+        </div>
+        <section class="panel feed-summary"><h3>Job search coverage</h3><p id="filter-summary" class="muted"></p><div id="feed-sources"></div></section>
+        <nav class="tabs" aria-label="Results"><button data-tab="jobs" class="active">Opportunities</button><button data-tab="career">Career knowledge</button><button data-tab="skills">Skill review</button><button data-tab="trace">Agent steps</button></nav>
+        <section id="jobs" class="tab-content"></section>
+        <section id="career" class="tab-content" hidden></section>
+        <section id="skills" class="tab-content" hidden></section>
+        <section id="trace" class="tab-content" hidden></section>
+        <details class="panel cautions"><summary>Limitations and interpretation</summary><ul id="warnings"></ul></details>
+      </div>
+      <details class="panel benchmark"><summary>Model evaluation results</summary><p>Held-out dataset results from Person 2. These are not hiring outcomes or live-market accuracy.</p><div id="benchmark-data"></div></details>
+    </section>
+  </div>
+</main>
+<dialog id="application-dialog" class="application-dialog">
+  <div class="dialog-head"><div><p class="eyebrow">APPLICATION AGENT</p><h2 id="draft-title">Application draft</h2><p class="muted" id="draft-company"></p></div><button type="button" class="secondary" id="close-draft">Close</button></div>
+  <p class="notice" id="draft-notice">Review the draft. Nothing is submitted automatically.</p>
+  <div class="draft-grid">
+   <label>First name<input id="draft-first_name" autocomplete="off" maxlength="100"></label>
+   <label>Last name<input id="draft-last_name" autocomplete="off" maxlength="100"></label>
+   <label>Full name<input id="draft-full_name" autocomplete="off" maxlength="200"></label>
+   <label>Email<input id="draft-email" type="email" autocomplete="off" maxlength="254"></label>
+   <label>Phone<input id="draft-phone" type="tel" autocomplete="off" maxlength="80"></label>
+   <label>LinkedIn URL<input id="draft-linkedin" type="url" maxlength="500"></label>
+   <label class="wide">Portfolio / GitHub URL<input id="draft-portfolio" type="url" maxlength="500"></label>
+   <label class="wide">Cover letter / message<textarea id="draft-cover_letter" rows="7" maxlength="8000"></textarea></label>
+
+   <details class="wide extra-facts" open><summary>Additional application information (editable, only provide true facts)</summary>
+     <div class="draft-grid">
+     <label>City<input id="draft-city" maxlength="150"></label><label>Country of residence<input id="draft-country" maxlength="150"></label>
+     <label>Degree / education level<input id="draft-degree" maxlength="200"></label><label>University<input id="draft-university" maxlength="250"></label>
+     <label>Major<input id="draft-major" maxlength="200"></label><label>Graduation year<input id="draft-graduation_year" maxlength="20"></label>
+     <label>Current job title<input id="draft-current_title" maxlength="200"></label><label>Current or most recent employer<input id="draft-employer" maxlength="250"></label>
+     <label>Years of experience (if known)<input id="draft-years_experience" maxlength="20"></label>
+     <label class="wide">Relevant skills<textarea id="draft-skills" rows="2" maxlength="3000"></textarea></label>
+     <label class="wide">Professional summary<textarea id="draft-profile_summary" rows="3" maxlength="3000"></textarea></label>
+     <label class="wide">Relevant experience or projects<textarea id="draft-experience" rows="3" maxlength="4000"></textarea></label>
+     <label class="wide">Why this role / motivation<textarea id="draft-motivation" rows="3" maxlength="3000"></textarea></label>
+     </div>
+   </details>
+   <label class="wide"><input type="checkbox" id="draft-attach"> Attach the selected CV when filling the form (optional)</label>
+   <label class="wide">CV attachment (uses original uploaded CV if not changed)<input id="draft-file" type="file" accept=".pdf,.docx,.txt"></label>
+  </div>
+  <div id="draft-error" class="error" role="alert" hidden></div>
+  <div class="draft-buttons"><button type="button" class="secondary" id="draft-edit">Edit draft</button><button type="button" class="secondary" id="draft-no">Don't apply</button><button type="button" class="primary" id="draft-apply">Apply — open form</button></div>
+  <section id="browser-action" hidden>
+    <h3>Application browser</h3><p class="muted">Navigate to the actual employer application form in the new browser window. Sign in manually if required. Then scan the visible questions, review proposed answers and approve filling.</p>
+    <p id="browser-status" role="status"></p><p id="browser-origin" class="meta"></p>
+    <button type="button" id="draft-scan" class="secondary" disabled>Scan application &amp; prepare answers</button>
+    <div id="form-questions" hidden></div>
+    <button type="button" id="draft-fill" class="primary" disabled>Fill approved answers on actual form</button>
+    <div id="fill-result"></div><p class="privacy">Filling and attaching may share data with the destination before submission. Review any unanswered questions, declarations and file attachments. The final Submit action is yours.</p>
+  </section>
+</dialog>
+<footer>HireMatch · Local academic prototype · Results support applicant exploration, not hiring decisions.</footer>
+</body>
+</html>

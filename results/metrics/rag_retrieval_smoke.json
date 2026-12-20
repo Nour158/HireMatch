@@ -1,0 +1,48 @@
+{
+  "occupations": 4055,
+  "chunks": 15101,
+  "embedding_dimension": 384,
+  "cached": false,
+  "seconds": 18.305,
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "method": "normalized cosine / exact vector search",
+  "smoke_queries": [
+    {
+      "query": "Machine learning data scientist Python SQL statistics career",
+      "returned": 5,
+      "seconds": 0.0733,
+      "top_titles": [
+        "data scientist",
+        "data engineer",
+        "data warehouse designer",
+        "database developer",
+        "Data Scientists"
+      ]
+    },
+    {
+      "query": "Robotics engineer ROS sensors autonomous control systems",
+      "returned": 5,
+      "seconds": 0.0304,
+      "top_titles": [
+        "Robotics Technicians",
+        "industrial robot controller",
+        "robotics engineer",
+        "Robotics Engineers",
+        "robotics engineering technician"
+      ]
+    },
+    {
+      "query": "Business analyst financial analysis Excel Power BI",
+      "returned": 5,
+      "seconds": 0.0253,
+      "top_titles": [
+        "business analyst",
+        "Financial and Investment Analysts",
+        "mergers and acquisitions analyst",
+        "Accountants and Auditors",
+        "middle office analyst"
+      ]
+    }
+  ],
+  "evaluation_type": "unlabeled retrieval smoke tests, not relevance accuracy"
+}
