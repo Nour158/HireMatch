@@ -433,3 +433,7 @@ Currently in development as an academic NLP final project.
 ---
 
 **HireMatch — Connecting Academic Potential with Real-World Opportunities.**
+
+## Running the Application Locally
+
+See the [Local Installation and Usage Guide](RUN_LOCALLY.md) for setup, model artifacts, API configuration, and application instructions.
