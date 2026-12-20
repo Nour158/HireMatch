@@ -1,0 +1,31 @@
+{
+  "starting_commit": "5b265a8",
+  "branch": "data-processing",
+  "selected_model": "Siamese BiLSTM",
+  "selection_criterion": "validation macro F1",
+  "shared_split_manifest": "results/metrics/split_manifest.json",
+  "completed_models": [
+    "Siamese BiLSTM",
+    "TF-IDF"
+  ],
+  "missing_core_models": [
+    "Fine-tuned SBERT",
+    "Pretrained SBERT"
+  ],
+  "real_world_metrics_available": false,
+  "model_artifacts": [
+    "models\\bilstm_best.keras",
+    "models\\tfidf_thresholds.json",
+    "models\\tfidf_vectorizer.joblib"
+  ],
+  "knowledge_records": 0,
+  "skill_vocabulary_size": 38,
+  "limitations": [
+    "Exact deduplication does not guarantee absence of near duplicates.",
+    "Original labels require provenance verification; proxy labels are not hiring outcomes.",
+    "Historical ads are not current vacancies; validate location and freshness.",
+    "Skill extraction is dictionary-based; human annotation required for quality estimates.",
+    "Models may truncate long documents; verify Arabic and cross-language performance.",
+    "No Agentic AI is implemented by Person 2."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "model": "TF-IDF",
+  "synthetic_test": true,
+  "scores": [
+    0.15172962218311728,
+    0.15172962218311728
+  ],
+  "absolute_difference": 0.0,
+  "limitation": "One synthetic name-marker test; not a fairness guarantee."
+}

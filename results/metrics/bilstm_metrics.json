@@ -1,0 +1,13 @@
+{
+  "model": "Siamese BiLSTM",
+  "accuracy": 0.5255905511811023,
+  "precision_macro": 0.4805955467849969,
+  "recall_macro": 0.4304305079581198,
+  "f1_macro": 0.43027390524145764,
+  "f1_weighted": 0.5326051534978826,
+  "validation_f1": 0.691809495344752,
+  "test_fingerprint": "84fff8b8e511091ed320422ca27f2e09fbd8fa70aa94fa9329bf08b455d8d5a7",
+  "test_rows": 13716,
+  "inference_seconds": 26.66524919999938,
+  "thresholds": null
+}

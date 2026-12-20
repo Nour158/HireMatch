@@ -1,0 +1,45 @@
+{
+  "conflicting_pair_ids": 0,
+  "eligible_before_caps": {
+    "train": 15640,
+    "validation": 3682,
+    "test": 13716
+  },
+  "settings": {
+    "seed": 42,
+    "strict_job_disjoint": false,
+    "max_train": null,
+    "max_val": null,
+    "max_test": null
+  },
+  "splits": {
+    "train": {
+      "rows": 15640,
+      "fingerprint": "c4136410d92c44e4cb01b70e45d20edb59fe97c7ecfe5114f878da129cbc24c5",
+      "classes": {
+        "0": 10943,
+        "1": 3004,
+        "2": 1693
+      }
+    },
+    "validation": {
+      "rows": 3682,
+      "fingerprint": "8b030925fa5e67e31ec70ecb6dd82ddcbd14417fb871b49e18dc4e2396b8e41e",
+      "classes": {
+        "0": 2592,
+        "1": 630,
+        "2": 460
+      }
+    },
+    "test": {
+      "rows": 13716,
+      "fingerprint": "84fff8b8e511091ed320422ca27f2e09fbd8fa70aa94fa9329bf08b455d8d5a7",
+      "classes": {
+        "0": 8461,
+        "1": 3582,
+        "2": 1673
+      }
+    }
+  },
+  "caveat": "Exact normalized text IDs detect exact overlaps, not paraphrased/near duplicates. Review near duplicates and provenance."
+}

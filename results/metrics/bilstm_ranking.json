@@ -1,0 +1,8 @@
+{
+  "num_resumes": 309,
+  "precision@5": 0.2872707659115426,
+  "recall@5": 0.269771353030919,
+  "mrr": 0.46771678721474375,
+  "ndcg@5": 0.44475046663049944,
+  "candidate_pool": "labeled pairs in shared test subset; >=2 candidates and >=1 Good Fit"
+}

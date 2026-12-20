@@ -1,0 +1,50 @@
+{
+  "primary": {
+    "approved": false,
+    "license": "No explicit license stated on dataset card",
+    "provenance": "https://huggingface.co/datasets/med2425/resume-job-fit-merged-v1",
+    "notes": "93,733 resume-job pairs. Augmented data with Qwen2.5-32B-generated labels. Intended for resume-job compatibility modeling. Training permissions require confirmation."
+  },
+  "supplementary": {
+    "approved": false,
+    "license": "MIT metadata; source documentation requires clarification",
+    "provenance": "https://huggingface.co/datasets/nonameee12233/job-resume-matching",
+    "notes": "Candidate, job and matching score datasets. Scores are proxy compatibility labels, not verified hiring decisions."
+  },
+  "wuzzuf": {
+    "approved": false,
+    "license": "Requires verification",
+    "provenance": "https://www.kaggle.com/omarhanyy/wuzzuf-jobs",
+    "notes": "4,380 historical Egyptian job advertisements. Used for regional labor market analysis."
+  },
+  "arabjobs": {
+    "approved": false,
+    "license": "Requires verification",
+    "provenance": "https://github.com/drelhaj/ArabJobs",
+    "notes": "8,546 historical Arabic and Middle Eastern job advertisements. Gender is excluded from compatibility scoring."
+  },
+  "onet": {
+    "approved": false,
+    "license": "Requires verification",
+    "provenance": "https://www.onetcenter.org/database.html",
+    "notes": "O*NET version 31.1 occupational knowledge base. Skills, occupations and career requirements."
+  },
+  "esco": {
+    "approved": false,
+    "license": "Requires verification",
+    "provenance": "https://esco.ec.europa.eu/",
+    "notes": "ESCO version 1.2.1 occupational and skills taxonomy. Used for skill normalization and career knowledge."
+  },
+  "remotive": {
+    "approved": false,
+    "license": "Subject to API usage terms",
+    "provenance": "https://remotive.com/api/remote-jobs",
+    "notes": "Global remote job listings. Listings require freshness verification."
+  },
+  "mena": {
+    "approved": false,
+    "license": "Subject to provider and source-platform terms",
+    "provenance": "https://apify.com/alfhar/mena-jobs-scraper",
+    "notes": "Middle Eastern job listings. Verify location eligibility, posting date and availability."
+  }
+}
